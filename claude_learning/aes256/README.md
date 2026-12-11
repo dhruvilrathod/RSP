@@ -9,10 +9,10 @@ there's nothing to install, and CNG uses the CPU's AES-NI instructions.
 You need the Visual Studio C++ Build Tools (MSVC). From PowerShell:
 
 ```powershell
-.\aes256\build.bat
+.\claude_learning\aes256\build.bat
 ```
 
-This produces `aes256\aes256.exe`. The script finds Visual Studio on its own
+This produces `claude_learning\aes256\aes256.exe`. The script finds Visual Studio on its own
 through `vswhere`.
 
 ## Run: interactive menu
@@ -20,7 +20,7 @@ through `vswhere`.
 Run it with no arguments, or double-click `aes256.exe`:
 
 ```powershell
-.\aes256\aes256.exe
+.\claude_learning\aes256\aes256.exe
 ```
 
 ```
@@ -44,8 +44,8 @@ Run it with no arguments, or double-click `aes256.exe`:
 ## Run: command line
 
 ```powershell
-.\aes256\aes256.exe enc input.txt input.txt.enc
-.\aes256\aes256.exe dec input.txt.enc output.txt
+.\claude_learning\aes256\aes256.exe enc input.txt input.txt.enc
+.\claude_learning\aes256\aes256.exe dec input.txt.enc output.txt
 ```
 
 - Add `-f` to overwrite an existing output file.
